@@ -1,0 +1,6 @@
+{
+  "name": "Beluma Health",
+  "description": "Beluma Health - Autonomous AI Health Agent that retrieves health data (integrated with Fasten Health & device metrics), schedules appointments via high-fidelity voice integrations, and automates clinical intake or referral forms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
